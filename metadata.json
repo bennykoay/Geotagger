@@ -1,0 +1,7 @@
+{
+  "name": "GeoTagger AI",
+  "description": "Smart photo geotagging tool powered by Gemini. Upload photos, auto-detect locations using AI vision, search via Maps Grounding, or manually pick coordinates, then download your geotagged images.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
